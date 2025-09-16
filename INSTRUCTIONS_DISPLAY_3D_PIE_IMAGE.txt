@@ -1,0 +1,17 @@
+# Instructions to display a PowerPoint 3D Pie Chart in Streamlit
+
+1. In PowerPoint, create your 3D pie chart using the template you like.
+2. Right-click the chart and select 'Save as Picture...' to export it as a PNG or JPG file (e.g., '3d_pie_chart.png').
+3. Place the exported image file in your project directory (e.g., in the same folder as 'dashboard.py').
+4. In your 'dashboard.py', add the following code where you want to display the image:
+
+import streamlit as st
+from PIL import Image
+
+# ...existing code...
+
+st.image('3d_pie_chart.png', caption='3D Pie Chart', use_column_width=True)
+
+# ...existing code...
+
+# This will display your exact 3D pie chart image in the Streamlit dashboard.
